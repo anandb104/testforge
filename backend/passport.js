@@ -1,3 +1,12 @@
 passport.use(
-    new LocalStrategy()
+    new LocalStrategy(
+        async(username,password,done)=>{
+            try{
+
+            }
+            catch{
+                
+            }
+        }
+    )
 )
